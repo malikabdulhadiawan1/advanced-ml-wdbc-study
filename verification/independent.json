@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "source_sha256": "d606af411f3e5be8a317a5a8b652b425aaf0ff38ca683d5327ffff94c3695f4a",
+  "manifest_sha256": "d6ad3dfd6a000a165ff7080ad6192a60025c0797c61a3fe2481743f896c39f8a",
+  "files_matching_manifest": 33,
+  "verified_partitions": {
+    "train": {
+      "n": 397,
+      "malignant": 148,
+      "benign": 249
+    },
+    "validation": {
+      "n": 84,
+      "malignant": 31,
+      "benign": 53
+    },
+    "test": {
+      "n": 88,
+      "malignant": 33,
+      "benign": 55
+    }
+  },
+  "checks": [
+    "Seeded partition order, disjoint coverage, labels and IDs",
+    "Training-only means and scales in all three model states",
+    "Validation winner and independently recomputed decision thresholds",
+    "Test probabilities reconstructed from LR and ANN weights",
+    "Both decision policies and majority baseline, all test classification metrics",
+    "Training centroids, silhouette winner, test cross-tabulation and adjusted Rand",
+    "All nine stratified bootstrap intervals from paired draws"
+  ],
+  "bootstrap_replicates": 2000,
+  "scope": "Saved result consistency. No retraining, source authentication or external validation."
+}
