@@ -1,0 +1,4 @@
+split,n,benign,malignant
+train,397,249,148
+validation,84,53,31
+test,88,55,33

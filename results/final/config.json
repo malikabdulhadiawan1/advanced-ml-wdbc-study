@@ -1,0 +1,37 @@
+{
+  "split_seed": 42,
+  "train_fraction": 0.7,
+  "validation_fraction": 0.15,
+  "lr_l2": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1
+  ],
+  "mlp_hidden": [
+    16,
+    32
+  ],
+  "mlp_l2": [
+    0.0001,
+    0.01
+  ],
+  "mlp_epochs": 600,
+  "mlp_learning_rate": 0.003,
+  "cluster_k": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "cluster_restarts": 10,
+  "threshold_recall_target": 0.95,
+  "bootstrap_replicates": 2000,
+  "robustness_seeds": [
+    7,
+    21,
+    84
+  ],
+  "protocol": "Select each model by validation macro F1 at 0.5, tie by lower log loss. Select threshold with greatest validation specificity subject to recall >= 0.95. Break threshold ties by proximity to 0.5 then smaller value. Do not refit. Select k by training silhouette without labels. Run robustness on primary development rows only. Freeze before final test evaluation."
+}

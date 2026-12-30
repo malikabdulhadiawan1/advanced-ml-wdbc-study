@@ -1,0 +1,23 @@
+{
+  "status": "FROZEN BEFORE TEST INFERENCE",
+  "selected_k": 2,
+  "supervised": {
+    "LR": {
+      "params": {
+        "l2": 0.01
+      },
+      "threshold": 0.5
+    },
+    "ANN": {
+      "params": {
+        "hidden": 16,
+        "l2": 0.01,
+        "epochs": 600,
+        "learning_rate": 0.003,
+        "seed": 42
+      },
+      "threshold": 0.5
+    }
+  },
+  "test_policy": "No refit after validation, no selection after test; both fixed thresholds reported"
+}

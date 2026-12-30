@@ -1,0 +1,31 @@
+feature,training_IQR_flag_count
+mean radius,10
+mean texture,6
+mean perimeter,10
+mean area,17
+mean smoothness,7
+mean compactness,12
+mean concavity,14
+mean concave points,7
+mean symmetry,11
+mean fractal dimension,12
+se radius,29
+se texture,15
+se perimeter,29
+se area,46
+se smoothness,19
+se compactness,19
+se concavity,19
+se concave points,10
+se symmetry,20
+se fractal dimension,19
+worst radius,13
+worst texture,4
+worst perimeter,10
+worst area,26
+worst smoothness,7
+worst compactness,11
+worst concavity,7
+worst concave points,0
+worst symmetry,13
+worst fractal dimension,14

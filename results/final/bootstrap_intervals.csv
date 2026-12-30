@@ -1,0 +1,10 @@
+comparison,metric,low,high
+LR,macro_f1,0.9372772630078403,1.0
+LR,recall,0.8484848484848485,1.0
+LR,roc_auc,1.0,1.0
+ANN,macro_f1,0.9629161399072903,1.0
+ANN,recall,0.9090909090909091,1.0
+ANN,roc_auc,1.0,1.0
+ANN minus LR (paired),macro_f1,0.0,0.03816916556358829
+ANN minus LR (paired),recall,0.0,0.09090909090909094
+ANN minus LR (paired),roc_auc,0.0,0.0
