@@ -1,0 +1,16 @@
+* text=auto
+*.py text eol=lf
+*.mjs text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.txt text eol=lf
+*.pdf binary
+*.pptx binary
+*.png binary
+*.npz binary
+*.zip binary
+*.bundle binary
+
+results/final/** -text
+*.data -text

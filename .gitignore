@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.runtime/
+results/primary/
+private-build/
+.DS_Store

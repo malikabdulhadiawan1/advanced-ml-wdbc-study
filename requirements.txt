@@ -1,0 +1,5 @@
+# Already available and actually used. No installer is run by this project.
+# Python 3.12.16 was used for verification.
+numpy==2.3.5
+pandas==3.0.1
+pillow==13.0.0
