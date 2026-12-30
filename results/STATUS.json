@@ -1,0 +1,6 @@
+{
+  "status": "COMPLETED",
+  "source": "UCI WDBC, DOI 10.24432/C5DW2B",
+  "manifest": "final/run_manifest.json",
+  "audit": "../verification/independent.json"
+}
